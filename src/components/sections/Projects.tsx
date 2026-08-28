@@ -23,7 +23,7 @@ export function Projects() {
                     href="/projects"
                     className="group inline-flex items-center gap-1.5 font-mono text-xs text-overlay transition-colors hover:text-mauve"
                 >
-                    <span>See all projects</span>
+                    <span>See more projects</span>
                     <ArrowRight
                         size={13}
                         className="transition-transform group-hover:translate-x-0.5"
@@ -33,4 +33,3 @@ export function Projects() {
         </section>
     );
 }
-

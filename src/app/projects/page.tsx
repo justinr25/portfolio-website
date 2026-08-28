@@ -32,7 +32,7 @@ export default function ProjectsPage() {
                         </Link>
 
                         <h1 className="text-3xl font-bold tracking-tight text-text sm:text-4xl">
-                            All Projects
+                            Projects
                         </h1>
                         <p className="mt-2 text-sm text-subtext">
                             Web applications, hackathon projects, and stuff

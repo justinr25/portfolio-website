@@ -67,6 +67,23 @@ export const projects: Project[] = [
         links: {},
     },
     {
+        id: "minlift",
+        name: "MinLift",
+        description:
+            "A universal cross-platform (iOS, Android, Web), local-first workout and weightlifting application built with Expo Router and NativeWind. Features zero-latency set logging, persistent state caching via Zustand, and offline-first cloud synchronization with Supabase PostgreSQL.",
+        techStack: [
+            "Expo",
+            "React Native",
+            "TypeScript",
+            "Supabase",
+            "PostgreSQL",
+            "NativeWind",
+            "Zustand",
+        ],
+        featured: true,
+        links: {},
+    },
+    {
         id: "splitr",
         name: "Splitr",
         description:
@@ -103,7 +120,7 @@ export const projects: Project[] = [
         description:
             "A neuroevolution simulation in Python evolving feedforward neural networks via the NEAT algorithm to play Flappy Bird autonomously, surpassing human-level consistency within 10 generations of 50 agents.",
         techStack: ["Python", "Pygame", "NEAT", "NumPy", "Matplotlib"],
-        featured: true,
+        featured: false,
         links: {
             github: "https://github.com/justinr25/flappy-bird-ai",
         },
@@ -224,6 +241,8 @@ export const skillGroups: SkillGroup[] = [
             "Node.js",
             "Express",
             "Flask",
+            "PostgreSQL",
+            "Supabase",
             "MongoDB",
             "SQLite",
             "Redis",
