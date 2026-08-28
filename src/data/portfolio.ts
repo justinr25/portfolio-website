@@ -70,7 +70,7 @@ export const projects: Project[] = [
         id: "minlift",
         name: "MinLift",
         description:
-            "A universal cross-platform (iOS, Android, Web), local-first workout and weightlifting application built with Expo Router and NativeWind. Features zero-latency set logging, persistent state caching via Zustand, and offline-first cloud synchronization with Supabase PostgreSQL.",
+            "A highly opinionated workout app tailored to my personal gym logging workflow, cutting out paywalls and social bloat. Built as a universal iOS and Web app using Expo Router and NativeWind, with Zustand for instant offline tracking and Supabase PostgreSQL.",
         techStack: [
             "Expo",
             "React Native",
@@ -78,7 +78,6 @@ export const projects: Project[] = [
             "Supabase",
             "PostgreSQL",
             "NativeWind",
-            "Zustand",
         ],
         featured: true,
         links: {},
@@ -160,7 +159,7 @@ export const projects: Project[] = [
         name: "Sudoku Solver",
         description:
             "A responsive web-based puzzle solver and generator featuring a step-by-step backtracking visualizer that animates algorithmic decision-making and solution discovery in real time.",
-        techStack: ["HTML", "CSS", "JavaScript"],
+        techStack: ["HTML", "CSS", "JavaScript", "Algorithms"],
         featured: false,
         links: {
             github: "https://github.com/justinr25/sudoku-solver",
@@ -171,7 +170,7 @@ export const projects: Project[] = [
         id: "pokemon-battle-simulator",
         name: "Pokémon Battle Simulator",
         description:
-            "A turn-based battle simulator that fetches live combat stats and move pools from the PokéAPI with animated combat transitions and dynamic health bars via GSAP.",
+            "A turn-based battle simulator that fetches live combat stats and move pools from the PokéAPI with animated combat transitions and dynamic health bars via GSAP. Helped me learn basic HTML, CSS, JavaScript, and how to incorporate external web APIs.",
         techStack: ["HTML", "CSS", "JavaScript"],
         featured: false,
         links: {
@@ -183,8 +182,8 @@ export const projects: Project[] = [
         id: "flappy-circle",
         name: "Flappy Circle",
         description:
-            "A responsive 2D arcade game built with HTML5 Canvas and vanilla JavaScript featuring custom gravity kinematics, collision detection, and persistent high scores via localStorage.",
-        techStack: ["HTML", "CSS", "JavaScript"],
+            "A responsive 2D arcade game built with HTML5 Canvas and vanilla JavaScript featuring custom gravity kinematics, collision detection, and persistent high scores via localStorage. Helped me learn HTML, CSS, and object-oriented programming with JavaScript",
+        techStack: ["HTML", "CSS", "JavaScript", "Canvas API"],
         featured: false,
         links: {
             github: "https://github.com/justinr25/flappy-circle",
@@ -195,7 +194,7 @@ export const projects: Project[] = [
         id: "pygame-flappy-bird",
         name: "Pygame Flappy Bird",
         description:
-            "A modular object-oriented 2D desktop game in Python using Pygame, featuring dynamic collision detection, responsive fullscreen scaling, and persistent high scores.",
+            "A modular object-oriented 2D desktop game in Python using Pygame, featuring dynamic collision detection, responsive fullscreen scaling, and persistent high scores. Helped me learn object-oriented programming in Python, and how to code game logic.",
         techStack: ["Python", "Pygame"],
         featured: false,
         links: {
@@ -206,7 +205,7 @@ export const projects: Project[] = [
         id: "todo-list",
         name: "Todo List",
         description:
-            "A responsive task management web application with priority tagging, due date scheduling, active filter controls, and persistent browser storage synchronization.",
+            "A responsive task management web application with priority tagging, due date scheduling, active filter controls, and persistent browser storage synchronization. Helped me learn basic HTML, CSS, and JavaScript basics.",
         techStack: ["HTML", "CSS", "JavaScript"],
         featured: false,
         links: {

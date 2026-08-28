@@ -1,13 +1,17 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { usePathname } from "next/navigation";
 
 const sectionIds = ["about", "experience", "projects", "education"];
 
 export function useActiveSection() {
+  const pathname = usePathname();
   const [activeSection, setActiveSection] = useState<string>("about");
 
   useEffect(() => {
+    if (pathname !== "/") return;
+
     const observers: IntersectionObserver[] = [];
 
     sectionIds.forEach((id) => {
@@ -33,7 +37,7 @@ export function useActiveSection() {
     return () => {
       observers.forEach((obs) => obs.disconnect());
     };
-  }, []);
+  }, [pathname]);
 
-  return activeSection;
+  return pathname === "/" ? activeSection : "";
 }
