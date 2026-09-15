@@ -58,15 +58,6 @@ export const experiences: Experience[] = [
 
 export const projects: Project[] = [
     {
-        id: "releet",
-        name: "ReLeet",
-        description:
-            "A universal web and mobile app for technical interview prep using pattern-based spaced repetition. Integrates Gemini AI to grade dictated problem-solving competency and SM-2 math scheduling to serve unseen LeetCode problems by algorithmic pattern.",
-        techStack: ["React Native", "Expo", "TypeScript", "Supabase", "Gemini"],
-        featured: true,
-        links: {},
-    },
-    {
         id: "minlift",
         name: "MinLift",
         description:
@@ -79,6 +70,15 @@ export const projects: Project[] = [
             "PostgreSQL",
             "NativeWind",
         ],
+        featured: true,
+        links: {},
+    },
+    {
+        id: "releet",
+        name: "ReLeet",
+        description:
+            "A universal web and mobile app for technical interview prep using pattern-based spaced repetition. Integrates Gemini AI to grade dictated problem-solving competency and SM-2 math scheduling to serve unseen LeetCode problems by algorithmic pattern.",
+        techStack: ["React Native", "Expo", "TypeScript", "Supabase", "Gemini"],
         featured: true,
         links: {},
     },
