@@ -73,15 +73,15 @@ export const projects: Project[] = [
         featured: true,
         links: {},
     },
-    {
-        id: "releet",
-        name: "ReLeet",
-        description:
-            "A universal web and mobile app for technical interview prep using pattern-based spaced repetition. Integrates Gemini AI to grade dictated problem-solving competency and SM-2 math scheduling to serve unseen LeetCode problems by algorithmic pattern.",
-        techStack: ["React Native", "Expo", "TypeScript", "Supabase", "Gemini"],
-        featured: true,
-        links: {},
-    },
+    // {
+    //     id: "releet",
+    //     name: "ReLeet",
+    //     description:
+    //         "A universal web and mobile app for technical interview prep using pattern-based spaced repetition. Integrates Gemini AI to grade dictated problem-solving competency and SM-2 math scheduling to serve unseen LeetCode problems by algorithmic pattern.",
+    //     techStack: ["React Native", "Expo", "TypeScript", "Supabase", "Gemini"],
+    //     featured: true,
+    //     links: {},
+    // },
     {
         id: "splitr",
         name: "Splitr",
@@ -119,7 +119,7 @@ export const projects: Project[] = [
         description:
             "A neuroevolution simulation in Python evolving feedforward neural networks via the NEAT algorithm to play Flappy Bird autonomously, surpassing human-level consistency within 10 generations of 50 agents.",
         techStack: ["Python", "Pygame", "NEAT", "NumPy", "Matplotlib"],
-        featured: false,
+        featured: true,
         links: {
             github: "https://github.com/justinr25/flappy-bird-ai",
         },
