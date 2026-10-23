@@ -11,7 +11,6 @@ export const profile: Profile = {
     title: "CS Student & Developer",
     university: "University of Michigan — Ann Arbor",
     degree: "BSE Computer Science (College of Engineering)",
-    // bio: "I'm a CS student at the University of Michigan building full-stack web apps, machine learning systems, and research software. I like working on things that solve real problems — whether that's a clinical screening tool for nurses or a reinforcement learning trading bot. Always learning, always shipping.",
     bio: "",
     email: "justin06.rosales@gmail.com",
     socials: [
@@ -30,29 +29,38 @@ export const profile: Profile = {
 
 export const experiences: Experience[] = [
     {
+        id: "claws-infrasructure-member",
+        role: "Backend Engineer",
+        organization:
+            "CLAWS (Collaborative Lab for Advancing Work in Space), University of Michigan",
+        dateRange: "September 2026 – Present",
+        location: "Ann Arbor, MI",
+        bullets: [],
+    },
+    {
+        id: "mako-frontend-developer",
+        role: "Software Developer",
+        organization: "Mako Streaming",
+        dateRange: "August 2026 – Present",
+        location: "Ann Arbor, MI",
+        bullets: [],
+    },
+    {
         id: "nurse-friend-dev",
-        role: "Student Software Developer",
+        role: "Software Developer",
         organization: "University of Michigan School of Nursing",
         dateRange: "May 2026 – Present",
         location: "Ann Arbor, MI",
-        bullets: [
-            // "Engineered a dynamic 11-step clinical assessment and HADS diagnostic screening tool in React Native, delivering instant automated calculation of anxiety scores (0–21) and real-time clinical severity feedback.",
-            // "Designed resilient client-side state management using Redux Toolkit slices, async dispatchers, and mock fallback objects, achieving zero runtime crashes in disconnected hospital environments.",
-            // "Created an interactive clinical results dashboard featuring a visual mindfulness breathing guide with smooth 60 FPS animation loops using the React Native Animated API.",
-        ],
+        bullets: [],
     },
     {
         id: "umich-research-assistant",
         role: "Research Assistant",
         organization:
             "University of Michigan — Civil & Environmental Engineering",
-        dateRange: "May 2026 – Present",
+        dateRange: "May 2026 – August 2026",
         location: "Ann Arbor, MI",
-        bullets: [
-            // "Architected the migration of monolithic research Jupyter Notebooks into modular, production-grade Python software pipelines for aerosol mass spectrometry analysis, eliminating 100% of codebase redundancy.",
-            // "Engineered a responsive desktop GUI application using CustomTkinter and embedded interactive Matplotlib canvases, reducing researchers' analytical workflow time by over 80%.",
-            // "Developed automated batch-processing data pipelines to sequentially analyze multi-file atmospheric chemistry datasets, scaling analytical throughput to generating 100+ publication-quality plots in seconds.",
-        ],
+        bullets: [],
     },
 ];
 
@@ -71,7 +79,9 @@ export const projects: Project[] = [
             "NativeWind",
         ],
         featured: true,
-        links: {},
+        links: {
+            github: "https://github.com/justinr25/MinLift",
+        },
     },
     // {
     //     id: "releet",
@@ -271,6 +281,8 @@ export const education: Education[] = [
         dateRange: "Aug 2025 - May 2029",
         location: "Ann Arbor, MI",
         coursework: [
+            "EECS 484: Database Management Systems",
+            "EECS 481: Software Engineering",
             "EECS 281: Data Structures and Algorithms",
             "EECS 370: Computer Organization",
             "EECS 280: Programming and Data Structures",
