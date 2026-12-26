@@ -1,18 +1,19 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { profile, siteDescription } from "@/data/portfolio";
+
+const title = `${profile.name} — ${profile.title}`;
 
 export const metadata: Metadata = {
-  title: "Justin Rosales — CS Student & Developer",
-  description:
-    "Personal portfolio of Justin Rosales, a Computer Science student at the University of Michigan building full-stack web apps, machine learning systems, and research software.",
+  title,
+  description: siteDescription,
   icons: [
     { rel: "icon", url: "/icon.svg", type: "image/svg+xml" },
     { rel: "icon", url: "/icon.jpg" },
   ],
   openGraph: {
-    title: "Justin Rosales — CS Student & Developer",
-    description:
-      "Computer Science student at the University of Michigan building full-stack web apps, ML systems, and research software.",
+    title,
+    description: siteDescription,
     type: "website",
     locale: "en_US",
   },

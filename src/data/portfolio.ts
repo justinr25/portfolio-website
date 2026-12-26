@@ -11,7 +11,7 @@ export const profile: Profile = {
     title: "CS Student & Developer",
     university: "University of Michigan — Ann Arbor",
     degree: "BSE Computer Science (College of Engineering)",
-    bio: "",
+    bio: "I'm interested in fullstack, infrastructure, and distributed systems. I enjoy learning how software works under the hood and building things that people find useful.",
     email: "justin06.rosales@gmail.com",
     socials: [
         {
@@ -27,23 +27,28 @@ export const profile: Profile = {
     ],
 };
 
+export const siteDescription =
+    "Justin Rosales is a computer science student at the University of Michigan interested in backend development, infrastructure, and distributed systems.";
+
 export const experiences: Experience[] = [
     {
-        id: "claws-infrasructure-member",
+        id: "claws-infrastructure-member",
         role: "Backend Engineer",
         organization:
             "CLAWS (Collaborative Lab for Advancing Work in Space), University of Michigan",
         dateRange: "September 2026 – Present",
         location: "Ann Arbor, MI",
-        bullets: [],
+        description:
+            "Developing a Go-based UDP telemetry client and gRPC backend hub for the NASA SUITS Challenge",
     },
     {
         id: "mako-frontend-developer",
-        role: "Software Developer",
-        organization: "Mako Streaming",
+        role: "Frontend Developer",
+        organization: "MAKO Streaming",
         dateRange: "August 2026 – Present",
         location: "Ann Arbor, MI",
-        bullets: [],
+        description:
+            "Developing film discovery and rewards features for MAKO’s streaming website",
     },
     {
         id: "nurse-friend-dev",
@@ -51,7 +56,8 @@ export const experiences: Experience[] = [
         organization: "University of Michigan School of Nursing",
         dateRange: "May 2026 – Present",
         location: "Ann Arbor, MI",
-        bullets: [],
+        description:
+            "Building an accessible mobile app for family caregivers with React Native and Firebase",
     },
     {
         id: "umich-research-assistant",
@@ -60,7 +66,8 @@ export const experiences: Experience[] = [
             "University of Michigan — Civil & Environmental Engineering",
         dateRange: "May 2026 – August 2026",
         location: "Ann Arbor, MI",
-        bullets: [],
+        description:
+            "Built Python tools to automate data analysis and plotting for atmospheric chemistry research",
     },
 ];
 
@@ -83,15 +90,6 @@ export const projects: Project[] = [
             github: "https://github.com/justinr25/MinLift",
         },
     },
-    // {
-    //     id: "releet",
-    //     name: "ReLeet",
-    //     description:
-    //         "A universal web and mobile app for technical interview prep using pattern-based spaced repetition. Integrates Gemini AI to grade dictated problem-solving competency and SM-2 math scheduling to serve unseen LeetCode problems by algorithmic pattern.",
-    //     techStack: ["React Native", "Expo", "TypeScript", "Supabase", "Gemini"],
-    //     featured: true,
-    //     links: {},
-    // },
     {
         id: "splitr",
         name: "Splitr",
@@ -278,9 +276,10 @@ export const education: Education[] = [
         id: "umich",
         school: "University of Michigan",
         degree: "BSE Computer Science",
-        dateRange: "Aug 2025 - May 2029",
         location: "Ann Arbor, MI",
         coursework: [
+            "EECS 485: Web Systems",
+            "EECS 445: Machine Learning",
             "EECS 484: Database Management Systems",
             "EECS 481: Software Engineering",
             "EECS 281: Data Structures and Algorithms",
@@ -293,7 +292,6 @@ export const education: Education[] = [
         id: "kamsc",
         school: "Kalamazoo Area Mathematics and Science Center",
         degree: "High School Diploma",
-        dateRange: "Aug 2021 - May 2025",
         location: "Kalamazoo, MI",
         coursework: ["AP CSA", "AP CSP", "AP Physics C", "AP Calculus BC"],
     },

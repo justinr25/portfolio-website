@@ -20,7 +20,7 @@ export interface Experience {
   organization: string;
   dateRange: string;
   location: string;
-  bullets: string[];
+  description: string;
 }
 
 export interface Project {
@@ -45,7 +45,6 @@ export interface Education {
   id: string;
   school: string;
   degree?: string;
-  dateRange: string;
   location: string;
   coursework: string[];
 }

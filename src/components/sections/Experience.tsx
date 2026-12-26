@@ -23,16 +23,9 @@ export function Experience() {
               <h3 className="font-semibold text-text">{exp.role}</h3>
               <p className="mb-3 text-sm text-mauve">{exp.organization}</p>
 
-              <ul className="space-y-2">
-                {exp.bullets.map((bullet, idx) => (
-                  <li
-                    key={idx}
-                    className="relative pl-4 text-sm leading-relaxed text-subtext before:absolute before:left-0 before:top-2 before:h-1 before:w-1 before:rounded-full before:bg-overlay"
-                  >
-                    {bullet}
-                  </li>
-                ))}
-              </ul>
+              <p className="text-sm leading-relaxed text-subtext">
+                {exp.description}
+              </p>
             </div>
           </div>
         ))}

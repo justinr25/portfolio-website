@@ -13,14 +13,9 @@ export function Education() {
                         key={edu.id}
                         className="flex flex-col gap-2 rounded-lg border border-surface bg-base p-6 transition-colors hover:border-overlay"
                     >
-                        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between">
-                            <h3 className="font-semibold text-text">
-                                {edu.school}
-                            </h3>
-                            <span className="font-mono text-xs text-overlay">
-                                {edu.dateRange}
-                            </span>
-                        </div>
+                        <h3 className="font-semibold text-text">
+                            {edu.school}
+                        </h3>
 
                         {edu.degree && (
                             <p className="text-sm text-mauve">{edu.degree}</p>

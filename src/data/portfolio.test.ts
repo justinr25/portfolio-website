@@ -31,7 +31,7 @@ describe("portfolio data integrity", () => {
         expect(exp.role).toBeTruthy();
         expect(exp.organization).toBeTruthy();
         expect(exp.dateRange).toBeTruthy();
-        expect(exp.bullets).toBeDefined();
+        expect(exp.description.trim()).toBeTruthy();
       });
     });
 
