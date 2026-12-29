@@ -47,4 +47,5 @@ export interface Education {
   degree?: string;
   location: string;
   coursework: string[];
+  foundationalCourses?: string[];
 }

@@ -282,6 +282,8 @@ export const education: Education[] = [
             "EECS 489: Computer Networks",
             "EECS 484: Database Management Systems",
             "EECS 481: Software Engineering",
+        ],
+        foundationalCourses: [
             "EECS 281: Data Structures and Algorithms",
             "EECS 370: Computer Organization",
             "EECS 280: Programming and Data Structures",
