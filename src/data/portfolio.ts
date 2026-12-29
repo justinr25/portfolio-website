@@ -288,6 +288,7 @@ export const education: Education[] = [
             "EECS 370: Computer Organization",
             "EECS 280: Programming and Data Structures",
             "EECS 203: Discrete Mathematics",
+            "EECS 201: Computer Science Pragmatics",
         ],
     },
     {
