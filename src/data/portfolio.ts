@@ -43,7 +43,7 @@ export const experiences: Experience[] = [
     },
     {
         id: "mako-frontend-developer",
-        role: "Frontend Developer",
+        role: "Software Developer",
         organization: "MAKO Streaming",
         dateRange: "August 2026 – Present",
         location: "Ann Arbor, MI",
