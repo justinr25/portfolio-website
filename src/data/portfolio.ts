@@ -279,7 +279,7 @@ export const education: Education[] = [
         location: "Ann Arbor, MI",
         coursework: [
             "EECS 485: Web Systems",
-            "EECS 445: Machine Learning",
+            "EECS 489: Computer Networks",
             "EECS 484: Database Management Systems",
             "EECS 481: Software Engineering",
             "EECS 281: Data Structures and Algorithms",
